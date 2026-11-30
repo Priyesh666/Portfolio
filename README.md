@@ -18,6 +18,9 @@ portfolio/
     └── images/                    # profile photo, project screenshots, certificates
 ```
 
+
+Live Page - 'https://priyesh666.github.io/Portfolio/'
+
 ## Run locally
 
 Just open `index.html` in a browser. For the most accurate behaviour, serve the folder:
