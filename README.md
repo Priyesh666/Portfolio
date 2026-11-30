@@ -19,7 +19,7 @@ portfolio/
 ```
 
 
-[View Live Portfolio](https://priyesh666.github.io/Portfolio/)
+[Live Portfolio Website](https://priyesh666.github.io/Portfolio/)
 
 ## Run locally
 
